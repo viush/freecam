@@ -1,0 +1,13 @@
+id = "freecam"
+name = "Freecam"
+version = "0.1.0"
+description = "Detached free-flying camera with smooth inertia, scroll-wheel speed control, fluid-fog clearing, hand hiding, and frozen player body."
+authors = ["NotViush"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "2d3daccf2db61f0bd046ee661285763e2d95b6bce8b02eb295e364546fb98689d53fc71c98027e4777866895614888f728ae3072ba54aa533c58c61332a572ee"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
