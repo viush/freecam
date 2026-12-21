@@ -1,0 +1,16 @@
+{
+  "freecam.setting.base_speed": "Base Flight Speed",
+  "freecam.setting.base_speed.tooltip": "Default blocks-per-tick flight speed multiplier (1.0x is comfortable cruising speed).",
+  "freecam.setting.sprint_multiplier": "Sprint Multiplier",
+  "freecam.setting.sprint_multiplier.tooltip": "Speed multiplier while holding Sprint (Ctrl) in Freecam.",
+  "freecam.setting.smooth_movement": "Smooth Inertia",
+  "freecam.setting.smooth_movement.tooltip": "Smoothly accelerate and glide to a stop instead of snapping instantly.",
+  "freecam.setting.pitch_flight": "Pitch-Based Flight",
+  "freecam.setting.pitch_flight.tooltip": "When enabled, W/S flies toward where you look (including up/down). When off, W/S stays level and Space/Shift control altitude.",
+  "freecam.setting.clear_fluid_fog": "Clear Fluid Fog",
+  "freecam.setting.clear_fluid_fog.tooltip": "Hide underwater, lava, and powder snow submersion fog while in Freecam.",
+  "freecam.setting.hide_hand": "Hide First-Person Hand",
+  "freecam.setting.hide_hand.tooltip": "Hide your held item and arm while detached in Freecam.",
+  "freecam.setting.show_hud": "Show Freecam HUD",
+  "freecam.setting.show_hud.tooltip": "Display a compact badge with flight speed and camera coordinates."
+}
